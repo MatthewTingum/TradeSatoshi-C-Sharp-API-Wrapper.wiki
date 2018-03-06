@@ -4,19 +4,33 @@ TradeSatoshiAPI.Entities
 ```
 
 [Balance](#balance)
+
 [CancelOrder](#cancelorder)
+
 [CurrencyList](#currencylist)
+
 [Deposit](#deposit)
+
 [GenerateAddress](#generateaddress)
+
 [MarketHistory](#markethistory)
+
 [MarketSummary](#marketsummary)
+
 [Order](#order)
+
 [OrderBook](#orderbook)
+
 [Buy](#buy)
+
 [Sell](#sell)
+
 [SubmitOrder](#submitorder)
+
 [SubmitWithdraw](#submitwithdraw)
+
 [Transfer](#transfer)
+
 [Withdrawl](#withdrawl)
 
 
