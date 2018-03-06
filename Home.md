@@ -24,6 +24,7 @@ Returns a list of all currencies available for trade.
 ```C#
 Task<CurrencyList[]> GetCurrencyList()
 ```
+**Returns: **[[ CurrencyList[] | entities#currency ]]
 
 ### GetTicker()
 **Decription:**
