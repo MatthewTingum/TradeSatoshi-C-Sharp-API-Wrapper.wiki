@@ -3,6 +3,14 @@
 TradeSatoshiAPI.Enum
 ```
 
+[CancelType](#canceltype)
+
+[OrderType](#ordertype)
+
+[TradingPair](#tradingpair)
+
+
+
 ## CancelType
 
 | Name| Description|
